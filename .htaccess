@@ -1,0 +1,5 @@
+# Block direct browser access to PHP includes and SQL files
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(includes|database)(/|$) - [F,L]
+</IfModule>

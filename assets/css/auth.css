@@ -1,0 +1,162 @@
+/* =============================================
+   AUTH.CSS — Register / Login / Dashboard
+   New file. Uses the same tokens as style.css
+   (--dark #0d1b17, --cream #e5e3da, --red #d14023, --blue #48a8dd)
+   and the same card look as the plan-page cards.
+   Loads after style.css + destinations.css.
+   ============================================= */
+
+body.auth-page {
+  background-color: #e5e3da;
+}
+
+.auth-section {
+  background-color: #e5e3da;
+  display: flex;
+  justify-content: center;
+  padding: 80px 24px 120px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(13, 27, 23, 0.1);
+  border-radius: var(--radius-md);
+  padding: 44px 40px;
+  box-shadow: 0 30px 60px rgba(9, 27, 20, 0.08);
+  color: #0d1b17;
+}
+
+/* ---- form fields ---- */
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.auth-field label {
+  font-family: 'Russo One', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0d1b17;
+  margin-bottom: 8px;
+}
+
+.auth-field input {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;               /* 16px stops iOS zooming into the field */
+  color: #0d1b17;
+  background-color: #f4f3ee;
+  border: 1.5px solid rgba(13, 27, 23, 0.15);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.auth-field input:focus {
+  background-color: #ffffff;
+  border-color: #48a8dd;
+  box-shadow: 0 0 0 4px rgba(72, 168, 221, 0.18);
+}
+
+/* ---- button: reuses .btn-primary (red pill, Russo One) ---- */
+.auth-card .btn-primary {
+  display: block;
+  width: 100%;
+  border: 0;
+  margin-top: 8px;
+  padding: 16px 24px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* ---- messages ---- */
+.form-error,
+.form-success {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-sm);
+}
+
+.form-error {
+  color: #9c2d17;
+  background-color: rgba(209, 64, 35, 0.08);
+  border-left: 4px solid #d14023;
+}
+
+.form-success {
+  color: #1d5f85;
+  background-color: rgba(72, 168, 221, 0.12);
+  border-left: 4px solid #48a8dd;
+}
+
+/* ---- link under the form ---- */
+.auth-alt {
+  margin-top: 26px;
+  text-align: center;
+  font-size: 15px;
+  color: rgba(13, 27, 23, 0.7);
+}
+
+.auth-alt a {
+  color: #d14023;
+  font-weight: 600;
+}
+
+.auth-alt a:hover {
+  text-decoration: underline;
+}
+
+/* ---- dashboard ---- */
+.auth-card p.auth-lead {
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(13, 27, 23, 0.75);
+  margin-bottom: 28px;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 480px) {
+  .auth-section { padding: 48px 16px 80px; }
+  .auth-card    { padding: 32px 22px; }
+}
+
+/* ---- My trips list (dashboard) ---- */
+.my-trips {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0 28px;
+}
+
+.my-trip {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #e5e3da;
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-size: 14px;
+  color: #0d1b17;
+}
+
+.my-trip strong {
+  font-family: 'Russo One', sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+}
+
+.auth-lead a {
+  color: #d14023;
+  text-decoration: underline;
+}

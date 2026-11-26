@@ -1,0 +1,273 @@
+/* =============================================
+   PLANTRIP.CSS
+   Extends style.css + destinations.css
+   for plantrip.html page
+
+   Style 2 cards: white/light with subtle border
+   on the cream background
+   ============================================= */
+
+/* ---- PAGE BASE ---- */
+body.plan-page {
+  background-color: #e5e3da;
+}
+
+/* =============================================
+   HERO OVERRIDE — Plan Your Trip
+   ============================================= */
+body.plan-page .dest-hero::before {
+  background:
+    radial-gradient(ellipse at 60% 30%, rgba(72, 168, 221, 0.08) 0%, transparent 55%),
+    radial-gradient(ellipse at 25% 75%, rgba(209, 64, 35, 0.06) 0%, transparent 50%);
+}
+
+/* =============================================
+   SECTION BACKGROUNDS
+   ============================================= */
+#best-time      { background-color: #e5e3da; }
+#get-here       { background-color: #dbd9d0; }
+#getting-around { background-color: #e5e3da; }
+#travel-tips    { background-color: #dbd9d0; }
+
+/* =============================================
+   RIGHT COLUMN LAYOUT
+   Replaces dest-right-col for plan pages
+   since we have no small image grid
+   ============================================= */
+.plan-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+  height: 780px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.plan-right-col::-webkit-scrollbar {
+  display: none;
+}
+
+/* =============================================
+   OPTION C — INFO LIST
+   White cards with subtle border
+   ============================================= */
+.plan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.plan-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(13, 27, 23, 0.1);
+  border-radius: 16px;
+  padding: 20px 24px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+.plan-list-title,
+.plan-list-desc,
+.plan-card-title,
+.plan-card-desc {
+  color: #0d1b17 !important;
+}
+
+.plan-list-item:hover {
+  border-color: rgba(13, 27, 23, 0.22);
+  box-shadow: 0 8px 28px rgba(13, 27, 23, 0.08);
+  transform: translateX(4px);
+}
+
+
+
+.plan-list-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.plan-list-title {
+  font-family: 'Russo One', sans-serif;
+  font-size: 15px;
+  color: #0d1b17 !important;
+  letter-spacing: 0.02em;
+}
+
+.plan-list-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  color: #0d1b17 !important;
+  opacity: 0.6;
+  line-height: 1.7;
+}
+
+/* =============================================
+   OPTION B — ICON CARDS
+   White cards with subtle border — slightly
+   taller and more prominent than list items
+   ============================================= */
+.plan-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.plan-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(13, 27, 23, 0.1);
+  border-radius: 20px;
+  padding: 24px 28px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle left accent bar on hover */
+.plan-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: #d14023;
+  border-radius: 20px 0 0 20px;
+  transform: scaleY(0);
+  transition: transform 0.25s ease;
+  transform-origin: bottom;
+}
+
+.plan-card:hover::before {
+  transform: scaleY(1);
+}
+
+.plan-card:hover {
+  border-color: rgba(209, 64, 35, 0.2);
+  box-shadow: 0 10px 32px rgba(13, 27, 23, 0.1);
+  transform: translateX(4px);
+}
+
+.plan-card-icon {
+  font-size: 32px;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.plan-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.plan-card-title {
+  font-family: 'Russo One', sans-serif;
+  font-size: 17px;
+  color: #0d1b17;
+  letter-spacing: 0.02em;
+}
+
+.plan-card-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  color: #0d1b17;
+  opacity: 0.6;
+  line-height: 1.75;
+}
+
+/* =============================================
+   SUBTITLE ACCENT COLORS PER SECTION
+   ============================================= */
+#best-time      .dest-subtitle { color: #48a8dd; }
+#get-here       .dest-subtitle { color: #d14023; }
+#getting-around .dest-subtitle { color: #48a8dd; }
+#travel-tips    .dest-subtitle { color: #d14023; }
+
+/* =============================================
+   WATERMARK NUMBER — lighter on cream
+   ============================================= */
+body.plan-page .dest-img-number {
+  color: #0d1b17;
+  opacity: 0.08;
+}
+
+/* =============================================
+   PARAGRAPH
+   ============================================= */
+body.plan-page .dest-para {
+  line-height: 1.85;
+  font-size: clamp(13px, 0.95vw, 15.5px);
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+body.plan-page .footer {
+  background-color: #0d1b17;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 1200px) {
+  .plan-right-col {
+    height: auto;
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 768px) {
+  .plan-right-col {
+    gap: 28px;
+  }
+
+  .plan-list-item {
+    padding: 16px 18px;
+    border-radius: 14px;
+  }
+
+  .plan-card {
+    padding: 18px 20px;
+    border-radius: 16px;
+  }
+
+  .plan-list-icon {
+    font-size: 22px;
+  }
+
+  .plan-card-icon {
+    font-size: 26px;
+  }
+
+  .plan-list-title,
+  .plan-card-title {
+    font-size: 14px;
+  }
+
+  .plan-list-desc,
+  .plan-card-desc {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .plan-list {
+    gap: 12px;
+  }
+
+  .plan-cards {
+    gap: 12px;
+  }
+
+  .plan-list-item,
+  .plan-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

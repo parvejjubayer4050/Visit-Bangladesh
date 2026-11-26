@@ -1,0 +1,116 @@
+/* =============================================
+   CULTURE.CSS
+   Extends style.css + destinations.css
+   for culture.html page
+   
+   Additional overrides and section-specific
+   styling for Culture & Cuisine page
+   ============================================= */
+
+/* ---- PAGE IDENTITY ---- */
+body.culture-page {
+  background-color: #e5e3da;
+}
+
+/* =============================================
+   HERO OVERRIDE — Culture & Cuisine
+   Subtle radial accent different from destinations
+   ============================================= */
+body.culture-page .dest-hero::before {
+  background:
+    radial-gradient(ellipse at 70% 40%, rgba(72, 168, 221, 0.09) 0%, transparent 55%),
+    radial-gradient(ellipse at 15% 70%, rgba(209, 64, 35, 0.07) 0%, transparent 50%);
+}
+
+/* =============================================
+   SECTION ACCENT COLORS
+   Each section gets a very subtle left border
+   accent to give each culture topic an identity
+   ============================================= */
+
+/* Pohela Boishakh — red */
+#pohela-boishakh .dest-big-img-wrap {
+  box-shadow: 0 24px 60px rgba(209, 64, 35, 0.14);
+}
+
+#pohela-boishakh .dest-title {
+  color: #0d1b17;
+}
+
+#pohela-boishakh .dest-subtitle {
+  color: #d14023;
+}
+
+/* Jamdani — blue */
+#jamdani .dest-big-img-wrap {
+  box-shadow: 0 24px 60px rgba(72, 168, 221, 0.14);
+}
+
+#jamdani .dest-subtitle {
+  color: #48a8dd;
+}
+
+/* Baul Music — warm amber override on subtitle */
+#baul-music .dest-big-img-wrap {
+  box-shadow: 0 24px 60px rgba(209, 64, 35, 0.12);
+}
+
+#baul-music .dest-subtitle {
+  color: #d14023;
+}
+
+/* Eid — blue */
+#eid .dest-big-img-wrap {
+  box-shadow: 0 24px 60px rgba(72, 168, 221, 0.12);
+}
+
+#eid .dest-subtitle {
+  color: #48a8dd;
+}
+
+/* National Dish — red */
+#national-dish .dest-big-img-wrap {
+  box-shadow: 0 24px 60px rgba(209, 64, 35, 0.14);
+}
+
+#national-dish .dest-subtitle {
+  color: #d14023;
+}
+
+/* =============================================
+   SECTION BACKGROUND TINTS
+   Slightly different cream tones per section
+   to give rhythm without being jarring
+   ============================================= */
+#pohela-boishakh  { background-color: #e5e3da; }
+#jamdani          { background-color: #dbd9d0; }
+#baul-music       { background-color: #e5e3da; }
+#eid              { background-color: #dbd9d0; }
+#national-dish    { background-color: #e5e3da; }
+
+/* =============================================
+   WATERMARK NUMBER — culture page uses same
+   faint number style from destinations.css
+   but with slightly reduced opacity for
+   the lighter cream background sections
+   ============================================= */
+body.culture-page .dest-img-number {
+  color: #0d1b17;
+  opacity: 0.08;
+}
+
+/* =============================================
+   PARAGRAPH — slightly tighter line-height
+   for the longer culture descriptions
+   ============================================= */
+body.culture-page .dest-para {
+  line-height: 1.85;
+  font-size: clamp(13px, 0.95vw, 15.5px);
+}
+
+/* =============================================
+   FOOTER OVERRIDE — same dark as destinations
+   ============================================= */
+body.culture-page .footer {
+  background-color: #0d1b17;
+}

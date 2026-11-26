@@ -1,0 +1,81 @@
+.culture-tabs {
+  margin-top: 30px;
+}
+
+/* chips sit on the dark hero, so they start light */
+.culture-tabs .chip {
+  color: var(--cream);
+  background: rgba(229, 227, 218, 0.08);
+  border-color: rgba(229, 227, 218, 0.25);
+}
+
+.culture-tabs .chip[aria-selected="true"] {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.culture-calendar {
+  background: var(--cream);
+  padding-bottom: 30px;
+}
+
+.culture-calendar .dest-title {
+  font-size: clamp(32px, 3vw, 52px);
+}
+
+.culture-calendar .dest-para {
+  margin: 12px 0 28px;
+}
+
+.month-chip[aria-pressed="true"] {
+  background: var(--dark);
+  border-color: var(--dark);
+  color: var(--cream);
+}
+
+.calendar-note {
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--dark);
+  opacity: 0.6;
+}
+
+.culture-cards-section {
+  background: var(--cream);
+  padding-top: 30px;
+}
+
+.culture-tag {
+  font-family: 'Russo One', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+/* cards that do not match the chosen month fade back */
+.culture-card.is-dim {
+  opacity: 0.3;
+}
+
+.culture-card.is-dim:hover {
+  opacity: 0.6;
+}
+
+.culture-where {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--dark);
+  opacity: 0.85;
+}
+
+.culture-where strong {
+  font-family: 'Russo One', sans-serif;
+  font-weight: 400;
+  color: var(--red);
+}
+
+/* anchor jumps land below the fixed navbar */
+.culture-page .dest-section {
+  scroll-margin-top: 80px;
+}

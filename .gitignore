@@ -1,0 +1,5 @@
+uploads/*
+!uploads/destinations/.gitkeep
+!uploads/hotels/.gitkeep
+.DS_Store
+.vscode/
